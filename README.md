@@ -22,5 +22,9 @@ Principais resultados obtidos através das consultas em [`financeiro.sql`](./fin
 
 * [x] Geração da base de dados (`lancamentos_financeiros.csv`)
 * [x] Consultas e validação em SQL (`financeiro.sql`)
-* [ ] Construção do painel de 1 página no Power BI
-* [ ] Publicação do print do dashboard neste README
+* [x] Construção do painel de 1 página no Power BI
+* [x] Publicação do print do dashboard neste README
+
+
+Print do Dashboard simples para visualização:
+<img width="1280" height="723" alt="image" src="https://github.com/user-attachments/assets/8edb22cf-281b-416a-a14e-37627e5da7a0" />
