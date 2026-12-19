@@ -6,7 +6,7 @@ Painel e consultas SQL desenvolvidos para acompanhar receitas, despesas, saldo l
 
 * `lancamentos_financeiros.csv` — Base com 200 registros (data, descrição, categoria, valor e status).
 * `financeiro.sql` — Consultas SQL respondendo às 5 perguntas de negócio (rodadas em SQLite via DBeaver).
-* *(Em breve)* Painel no Power BI e imagem executiva do dashboard.
+* Painel no Power BI e imagem executiva do dashboard.
 
 ## Etapa 1: Análise Exploratória (SQL)
 
